@@ -3,33 +3,54 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/pradumn-sanodiya/)
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](mailto:psanodiyasanodiya@gmail.com)
 
-> **Systems Programmer | C++ Enthusiast | Linux Developer**
-> Building high-performance applications and exploring the world of systems programming
+> **Specialist C++ Developer | Linux Systems Programming | Embedded Linux**
+> Building reliable, high-performance software in modern C++
 
 ---
 
 ## 🚀 About Me
 
-I'm a passionate software developer specializing in **system-level programming** and **high-performance applications** on Linux. With a strong foundation in C++, I focus on building efficient, scalable solutions that push the boundaries of performance and reliability.
+I'm a C++ developer with 7+ years of professional experience building and supporting production software. I've worked on embedded Linux, financial settlement systems, and CAD/simulation software, in roles from developer to engineering lead.
 
-Currently on an exciting journey to expand my expertise into modern systems languages, diving deep into **Rust** for memory-safe systems programming and **Go** for building concurrent, scalable services.
+Most of my work is in **modern C++**: designing components, tracking down memory leaks and concurrency bugs, and making existing code faster and more stable. I also use **Python** and **shell scripting** for tooling and automation, and build side projects in **Go** and **Rust**.
+
+I use **AI-assisted development** as a practical part of my daily workflow, which helps me deliver work faster while I stay responsible for design decisions and code quality.
+
+---
+
+## 💼 What I've Worked On
+
+**Embedded & Systems Software**
+- C++ applications for Linux, with a focus on efficiency, reliability and scalability
+- Inter-process communication and Yocto-based embedded Linux
+- Requirements analysis, code reviews and work with cross-functional teams
+
+**Banking & Financial Systems**
+- Application development and production support for a foreign exchange settlement system
+- Progressed from lead software engineer to engineering lead
+- C++, Java, Python and shell scripting on Linux
+
+**CAD & Simulation Software**
+- New features and enhancements for a large C/C++ desktop product
+- Integration of a third-party simulation solver, recognised with a Certificate of Excellence
+- New screens for the application's installation setup
+
+**Internal Developer Tools**
+- Browser-based dashboard for log analysis, showing live status of processes across a network (Django, Python, JavaScript)
+- Search interface for an internal knowledge base with NLP-ranked results (UI design and development)
+
+**Recognition:** Top Talent (FY2023-24) · Certificate of Excellence (2020)
 
 ---
 
 ## 💻 Core Expertise
 
-### Primary Focus
-- **C++ Development** on Linux
-  - System programming and low-level optimization
-  - Performance-critical applications
-  - Memory management and resource optimization
-  - Modern C++ standards and best practices
-
-- **Linux System Programming**
-  - POSIX APIs and system calls
-  - Process management and inter-process communication
-  - Multi-threading and concurrency
-  - Network programming and socket APIs
+- **Modern C++:** application design, STL, memory management, performance optimization
+- **Linux system programming:** POSIX APIs, processes, IPC, sockets
+- **Concurrency:** multi-threading, synchronization, debugging race conditions
+- **Services:** microservices and gRPC
+- **Quality:** unit testing with Google Test and CppUnit, code review, production support
+- **AI-assisted development:** effective use of AI tools to speed up delivery and improve productivity
 
 ---
 
@@ -59,43 +80,39 @@ Currently on an exciting journey to expand my expertise into modern systems lang
 
 ## 🛠️ Technical Stack
 
-### Languages & Frameworks
-![C++](https://img.shields.io/badge/C++-Expert-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-Learning-000000?style=flat&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-Learning-00ADD8?style=flat&logo=go&logoColor=white)
+### Languages
+![C++](https://img.shields.io/badge/C++-Primary-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-Proficient-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-Proficient-007396?style=flat&logo=java&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-Proficient-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![Java](https://img.shields.io/badge/Java-Working%20Knowledge-007396?style=flat)
+![C#](https://img.shields.io/badge/C%23-Working%20Knowledge-512BD4?style=flat)
+![Go](https://img.shields.io/badge/Go-Working%20Knowledge-00ADD8?style=flat&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-Learning-000000?style=flat&logo=rust&logoColor=white)
 
 ### Tools & Technologies
-- **Operating Systems:** Linux (Primary), POSIX-compliant systems
-- **DevOps & CI/CD:** Docker, GitHub Actions
+- **Platforms:** Linux, embedded Linux (Yocto)
+- **Concurrency & Communication:** Multi-threading, IPC, gRPC, microservices
+- **Testing:** Google Test, CppUnit
 - **Databases:** PostgreSQL, MySQL, MongoDB, DB2
-- **Version Control:** Git, GitHub
-- **Build Systems:** CMake, Make, Cargo (Rust), Go modules
-- **Web Technologies:** HTML, CSS, JavaScript (when needed)
+- **Build Systems:** CMake, Make, Bazel, Cargo, Go modules
+- **DevOps & Version Control:** Docker, GitHub Actions, Git, Perforce
+- **Web:** Django, HTML, CSS, JavaScript, Bootstrap
+- **Editors & Tracking:** VS Code, Visual Studio, IntelliJ, Jira
 
 ---
 
 ## 🔭 Featured Projects
 
-### C++ System Programming
-> *Check out my repositories for examples of:*
-- High-performance data structures and algorithms
-- Linux system utilities and tools
-- Multi-threaded applications
-- Network programming implementations
-
-### Rust Exploration
-> *Building foundational projects while learning:*
-- CLI tools and system utilities
-- Memory-safe systems applications
-- Exploring Rust's ownership and borrowing
-
-### Go Development
-> *Experimenting with:*
-- Concurrent programming patterns
-- Network services and APIs
-- Cloud-native applications
+| Project | What it is | Built with |
+|---|---|---|
+| [bounded-message-queue](https://github.com/psanodiya94/bounded-message-queue) | Header-only, fixed-capacity queue for passing work between threads | C++17, CMake, Google Test |
+| [cpp-odbc-wrapper](https://github.com/psanodiya94/cpp-odbc-wrapper) | Type-safe, testable wrapper around ODBC database access | C++17, Google Test, spdlog |
+| [stock-ticker](https://github.com/psanodiya94/stock-ticker) | Desktop stock ticker | C++20, Qt6, CMake |
+| [workflow-runner](https://github.com/psanodiya94/workflow-runner) | Runs commands and workflows on remote Linux machines over SSH, with a step-by-step debugger | Python |
+| [pcap_reader](https://github.com/psanodiya94/pcap_reader) | Web tool for reading and filtering network packet captures | Python |
+| [doxygen_comment_generator](https://github.com/psanodiya94/doxygen_comment_generator) | Generates Doxygen comments for C++ code and unit tests | Python |
+| [personal_expense_tracker](https://github.com/psanodiya94/personal_expense_tracker) | Full-stack expense tracker | Rust, Axum, Leptos, PostgreSQL |
+| [snapchat-go](https://github.com/psanodiya94/snapchat-go) | Real-time messaging backend with REST and WebSocket APIs | Go |
 
 **→** [Explore all repositories](https://github.com/psanodiya94?tab=repositories)
 
