@@ -1,7 +1,7 @@
 # Hi there, I'm Pradumn Sanodiya 👋
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/pradumn-sanodiya/)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](mailto:psanodiyasanodiya@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](mailto:sanodiya.rahul26@gmail.com)
 
 > **Specialist C++ Developer | Linux Systems Programming | Embedded Linux**
 > Building reliable, high-performance software in modern C++
@@ -151,7 +151,7 @@ I believe in the power of open-source collaboration. Feel free to:
 ## 📫 Let's Connect
 
 - **LinkedIn:** [Pradumn Sanodiya](https://www.linkedin.com/in/pradumn-sanodiya/)
-- **Email:** psanodiyasanodiya@gmail.com
+- **Email:** sanodiya.rahul26@gmail.com
 - **GitHub:** You're already here! ⭐ Feel free to star repositories you find interesting
 
 ---
