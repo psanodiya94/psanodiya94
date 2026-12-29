@@ -10,7 +10,7 @@
 
 ## 🚀 About Me
 
-I'm a C++ developer with 7+ years of professional experience building and supporting production software. I've worked on embedded Linux, financial settlement systems, and CAD/simulation software, in roles from developer to engineering lead.
+I'm a C++ developer with 8+ years of professional experience building and supporting production software. I've worked on embedded Linux, financial settlement systems, and CAD/simulation software, in roles from developer to engineering lead.
 
 Most of my work is in **modern C++**: designing components, tracking down memory leaks and concurrency bugs, and making existing code faster and more stable. I also use **Python** and **shell scripting** for tooling and automation, and build side projects in **Go** and **Rust**.
 
