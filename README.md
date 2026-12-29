@@ -120,9 +120,9 @@ I use **AI-assisted development** as a practical part of my daily workflow, whic
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=psanodiya94&show_icons=true&theme=dark&hide_border=true&include_all_commits=true)
+![GitHub Stats](./profile/stats.svg)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=psanodiya94&layout=compact&theme=dark&hide_border=true)
+![Top Languages](./profile/top-langs.svg)
 
 ---
 
