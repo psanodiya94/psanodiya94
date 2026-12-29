@@ -108,7 +108,6 @@ I use **AI-assisted development** as a practical part of my daily workflow, whic
 | [bounded-message-queue](https://github.com/psanodiya94/bounded-message-queue) | Header-only, fixed-capacity queue for passing work between threads | C++17, CMake, Google Test |
 | [cpp-odbc-wrapper](https://github.com/psanodiya94/cpp-odbc-wrapper) | Type-safe, testable wrapper around ODBC database access | C++17, Google Test, spdlog |
 | [stock-ticker](https://github.com/psanodiya94/stock-ticker) | Desktop stock ticker | C++20, Qt6, CMake |
-| [workflow-runner](https://github.com/psanodiya94/workflow-runner) | Runs commands and workflows on remote Linux machines over SSH, with a step-by-step debugger | Python |
 | [doxygen_comment_generator](https://github.com/psanodiya94/doxygen_comment_generator) | Generates Doxygen comments for C++ code and unit tests | Python |
 | [personal_expense_tracker](https://github.com/psanodiya94/personal_expense_tracker) | Full-stack expense tracker | Rust, Axum, Leptos, PostgreSQL |
 | [snapchat-go](https://github.com/psanodiya94/snapchat-go) | Real-time messaging backend with REST and WebSocket APIs | Go |
