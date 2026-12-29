@@ -118,14 +118,6 @@ I use **AI-assisted development** as a practical part of my daily workflow, whic
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](./profile/stats.svg)
-
-![Top Languages](./profile/top-langs.svg)
-
----
-
 ## 💡 What I Can Help With
 
 - **C++ Programming:** Best practices, performance optimization, modern C++ features
